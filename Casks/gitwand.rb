@@ -1,6 +1,6 @@
 cask "gitwand" do
-  version "3.15.1"
-  sha256 "dee8deaae83c1653af842791d38491caec74480652bd7d1a8bdf3f374450c75c"
+  version "3.15.2"
+  sha256 "45883a5950fcfd63dd48b86b69b9820b3e1ca9187f97d4d2d70f1cf7f2731fcc"
 
   url "https://github.com/devlint/GitWand/releases/download/v#{version}/GitWand_#{version}_universal.dmg",
       verified: "github.com/devlint/GitWand/"
